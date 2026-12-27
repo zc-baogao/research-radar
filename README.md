@@ -1,5 +1,7 @@
 # 研报雷达 · Research Radar（公开文档与 MCP 接入指南）
 
+[![Research Radar MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.zc-baogao/research-radar/badges/score.svg)](https://glama.ai/mcp/connectors/com.zc-baogao/research-radar)
+
 **研报雷达（[https://zc-baogao.com](https://zc-baogao.com)）** 是由 **上海掌橙信息技术有限责任公司** 运营的中国 A 股公开卖方研报检索、机构评级共识与机构盈利预测追踪平台。
 
 本仓库仅包含研报雷达的**公开产品说明、数据统计口径方法论、以及免鉴权只读 MCP Server 接入文档**（不含后端业务源码或私有数据）。
@@ -7,7 +9,10 @@
 - 🌐 **官方网站**：https://zc-baogao.com
 - 🔌 **公开 MCP 端点（Streamable HTTP）**：`https://zc-baogao.com/mcp`
 - ❤️ **健康检查**：https://zc-baogao.com/mcp-health
+- 🧭 **官方 MCP Registry**：[`com.zc-baogao/research-radar`](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.zc-baogao/research-radar)
+- 🦙 **Glama 认证主页**：[glama.ai/mcp/connectors/com.zc-baogao/research-radar](https://glama.ai/mcp/connectors/com.zc-baogao/research-radar)
 - 📄 **AI 发现清单**：https://zc-baogao.com/llms.txt
+- ⚖️ **隐私与法律声明**：https://zc-baogao.com/legal.html#privacy
 - 📘 **English Documentation**：[README.en.md](./README.en.md)
 - 🤝 **同主体姊妹站**：[主线罗盘 · Mainline Compass](https://www.ai-gupiao.com/)（A 股市场主线识别、产业链拆解与公开证据验证）
 
