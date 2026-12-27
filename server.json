@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.zc-baogao/research-radar",
+  "title": "Research Radar (研报雷达)",
+  "description": "China A-share public broker research reports, 180-day consensus ratings/target prices, and institutional earnings forecasts.",
+  "websiteUrl": "https://zc-baogao.com",
+  "repository": {
+    "url": "https://github.com/zc-baogao/research-radar",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zc-baogao.com/mcp"
+    }
+  ]
+}
