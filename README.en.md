@@ -1,5 +1,7 @@
 # Research Radar (研报雷达) — Public Documentation & MCP Server
 
+[![Research Radar MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.zc-baogao/research-radar/badges/score.svg)](https://glama.ai/mcp/connectors/com.zc-baogao/research-radar)
+
 **Research Radar ([https://zc-baogao.com](https://zc-baogao.com))** is a public China A-share sell-side research report search, broker consensus rating/target price, and institutional earnings forecast platform operated by **Shanghai Zhangcheng Information Technology Co., Ltd.**
 
 This repository hosts public documentation, methodology references, and connection guides for the **no-auth, read-only Streamable HTTP MCP Server** (no proprietary backend source code or private data).
@@ -7,8 +9,10 @@ This repository hosts public documentation, methodology references, and connecti
 - 🌐 **Website**: https://zc-baogao.com
 - 🔌 **Public MCP Endpoint (Streamable HTTP)**: `https://zc-baogao.com/mcp`
 - ❤️ **Health Check**: https://zc-baogao.com/mcp-health
+- 🧭 **Official MCP Registry**: [`com.zc-baogao/research-radar`](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.zc-baogao/research-radar)
+- 🦙 **Glama Verified Listing**: [glama.ai/mcp/connectors/com.zc-baogao/research-radar](https://glama.ai/mcp/connectors/com.zc-baogao/research-radar)
 - 📄 **AI Discovery (`llms.txt`)**: https://zc-baogao.com/llms.txt
-- ⚖️ **Legal & Privacy**: https://zc-baogao.com/legal.html
+- ⚖️ **Legal & Privacy**: https://zc-baogao.com/legal.html#privacy
 - 📘 **中文文档**: [README.md](./README.md)
 - 🤝 **Sister Platform**: [Mainline Compass (www.ai-gupiao.com)](https://www.ai-gupiao.com/) — China A-share market mainline identification, industry chain breakdown, and public evidence verification.
 
